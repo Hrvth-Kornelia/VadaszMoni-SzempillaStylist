@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VendégNaptár | Luxória</title>
+  <meta name="theme-color" content="#242424">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon.192.jfif">
+  <link rel="icon" type="image/jpeg" sizes="192x192" href="192favicon.jfif">
+  <link rel="icon" type="image/jpeg" sizes="512x512" href="icon.512.jfif">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.12.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="vendeg-emlekeszteto-admin.css">
+</head>
+<body>
+  <header class="luxoria-header">
+    <a class="home-button" href="index.html" aria-label="Főoldal">
+      <i class="bi bi-house" aria-hidden="true"></i><span>FŐOLDAL</span>
+    </a>
+  </header>
+
+  <main class="vendegnaptar-oldal">
+    <h1>VENDÉGNAPTÁR</h1>
+    <div class="arany-vonal" aria-hidden="true"></div>
+    <p class="alcim">Időpontok &amp; visszajelzések</p>
+
+    <section aria-label="Mai időpontok">
+      <div id="vendegIdopontLista" aria-live="polite" aria-busy="true">
+        <p class="allapot-uzenet">Időpontok betöltése...</p>
+      </div>
+    </section>
+
+    <div class="jelmagyarazat" aria-label="Visszajelzések jelmagyarázata">
+      <span class="jelmagyarazat-elem"><i class="bi bi-check-lg" aria-hidden="true"></i>Jön</span>
+      <span class="jelmagyarazat-pont" aria-hidden="true">•</span>
+      <span class="jelmagyarazat-elem"><i class="bi bi-x-lg" aria-hidden="true"></i>Nem jön</span>
+      <span class="jelmagyarazat-pont" aria-hidden="true">•</span>
+      <span class="jelmagyarazat-elem"><i class="bi bi-hourglass-split" aria-hidden="true"></i>Nincs válasz</span>
+    </div>
+  </main>
+  <script type="module" src="vendeg-emlekeszteto-admin.js"></script>
+</body>
+</html>

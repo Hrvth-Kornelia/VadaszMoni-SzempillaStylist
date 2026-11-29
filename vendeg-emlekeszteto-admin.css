@@ -1,0 +1,598 @@
+/* =========================
+   VENDÉGNAPTÁR – LUXÓRIA
+   TELJES ADMIN CSS
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --header-background: #2e2e2e;
+    --header-background-end: #151515;
+    --page-background: #f8f4ef;
+    --page-background-soft: #fffdf9;
+    --body-text: #332d29;
+    --paper: #f8f4ef;
+    --paper-strong: #fffdf9;
+    --ink: #332d29;
+    --taupe: #a98d78;
+    --champagne: #c8aa8e;
+    --white: #fffdf9;
+    --header-height: 88px;
+    --header-text: #f7f4f2;
+    --header-border: #f1e9c4;
+}
+
+/* =========================
+   ALAPOK
+========================= */
+
+html {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    min-width: 300px;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        180deg,
+        var(--page-background) 0%,
+        var(--page-background-soft) 100%
+    );
+
+    color: var(--body-text);
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 300;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================
+   FEJLÉC
+========================= */
+
+.luxoria-header {
+    position: relative;
+    z-index: 50;
+
+    width: 100%;
+    min-height: var(--header-height);
+    padding: 10px 16px;
+
+    display: flex;
+    align-items: center;
+
+    background: linear-gradient(
+        100deg,
+        var(--header-background) 0%,
+        var(--header-background-end) 100%
+    );
+
+    border-bottom: 1px solid rgba(230, 195, 168, .18);
+    box-shadow: 0 8px 22px rgba(46, 27, 20, .10);
+}
+
+/* =========================
+   FŐOLDAL GOMB
+========================= */
+
+.home-button {
+    min-height: 42px;
+    margin-left: 10px;
+    padding: 0 18px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    border: 1px solid var(--header-border);
+    border-radius: 999px;
+
+    color: var(--header-text);
+    background: rgba(255, 255, 255, .01);
+
+    font-family: "Bodoni Moda", Georgia, serif;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: .10em;
+    text-transform: uppercase;
+    text-decoration: none;
+
+    transition:
+        color .25s ease,
+        border-color .25s ease,
+        background-color .25s ease,
+        transform .25s ease;
+}
+
+.home-button i {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.home-button:hover {
+    color: #fff5ed;
+    border-color: #dfaa84;
+    background: rgba(255, 255, 255, .05);
+    transform: translateY(-1px);
+}
+
+.home-button:active {
+    transform: translateY(0);
+}
+
+/* =========================
+   VENDÉGNAPTÁR OLDAL
+========================= */
+
+.vendegnaptar-oldal {
+    width: 90%;
+    max-width: 500px;
+    margin: 62px auto 45px;
+    text-align: center;
+}
+
+/* =========================
+   FŐCÍM
+========================= */
+
+.vendegnaptar-oldal h1 {
+    margin: 0;
+
+    font-family: "Bodoni Moda", Georgia, serif;
+    font-size: 34px;
+    line-height: 1.08;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: .01em;
+    color: #1e1d1b;
+}
+
+/* =========================
+   ARANY VONAL
+========================= */
+
+.arany-vonal {
+    width: 48px;
+    height: 1px;
+    margin: 22px auto 28px;
+    background: #a4957f;
+}
+
+/* =========================
+   ALCÍM
+========================= */
+
+.alcim {
+    margin: 0 0 38px;
+
+    color: #99938e;
+
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    letter-spacing: .18em;
+}
+
+/* =========================
+   IDŐPONTOK LISTÁJA
+========================= */
+
+#vendegIdopontLista {
+    width: 100%;
+}
+
+/* =========================
+   VENDÉG IDŐPONT KÁRTYA
+========================= */
+
+.vendeg-idopont-sor {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto 14px;
+    padding: 18px 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+
+    background: #fffdf9;
+    border: 1px solid #e4d8cf;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(45, 28, 23, .04);
+}
+
+/* =========================
+   ÓRA IKON
+========================= */
+
+.ora-ikon {
+    flex: 0 0 auto;
+
+    font-size: 21px;
+    line-height: 1;
+    color: #b6905f;
+}
+
+/* =========================
+   IDŐPONT
+========================= */
+
+.idopont-ora {
+    flex: 0 0 auto;
+
+    font-family: "Bodoni Moda", Georgia, serif;
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 500;
+
+    color: #b0804f;
+    white-space: nowrap;
+}
+
+/* =========================
+   VENDÉG NEVE
+========================= */
+
+.vendeg-nev {
+    flex: 1;
+    min-width: 0;
+
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+
+    color: #332d29;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+/* =========================
+   FÜGGŐLEGES ARANY VONAL
+========================= */
+
+.idopont-elvalaszto {
+    flex: 0 0 1px;
+
+    width: 1px;
+    height: 30px;
+    margin: 0 4px;
+
+    background: #c8aa8e;
+}
+
+/* =========================
+   VISSZAJELZÉS IKON
+========================= */
+
+.status-ikon {
+    flex: 0 0 26px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 21px;
+    line-height: 1;
+}
+
+/* JÖN */
+
+.status-ikon.jon {
+    color: #66866d;
+}
+
+/* NEM JÖN */
+
+.status-ikon.nem-jon {
+    color: #b36f68;
+}
+
+/* NINCS VÁLASZ */
+
+.status-ikon.nincs-valasz {
+    color: #a4957f;
+}
+
+/* =========================
+   BETÖLTÉSI ÜZENET
+========================= */
+
+.allapot-uzenet {
+    margin: 0;
+    padding: 12px 10px;
+
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+
+    color: #99938e;
+    text-align: center;
+}
+
+/* =========================
+   HA NINCS MAI IDŐPONT
+========================= */
+
+.ures-allapot {
+    padding: 12px 15px 0;
+    text-align: center;
+}
+
+.ures-allapot > i {
+    display: block;
+    margin-bottom: 26px;
+
+    font-size: 70px;
+    line-height: 1;
+
+    color: #9e9a95;
+}
+
+.ures-allapot h2 {
+    margin: 0;
+
+    font-family: "Bodoni Moda", Georgia, serif;
+    font-size: 26px;
+    line-height: 1.2;
+    font-weight: 400;
+
+    color: #211f1d;
+}
+
+.ures-allapot p {
+    margin: 18px 0 0;
+
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+    letter-spacing: .14em;
+
+    color: #99938e;
+}
+
+/* =========================
+   JELMAGYARÁZAT
+========================= */
+
+.jelmagyarazat {
+    margin-top: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+
+    color: #99938e;
+
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 300;
+}
+
+.jelmagyarazat-elem {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.jelmagyarazat-elem i {
+    font-size: 14px;
+}
+
+.jelmagyarazat-pont {
+    color: #c8aa8e;
+}
+
+/* =========================
+   MOBIL
+========================= */
+
+@media (max-width: 600px) {
+
+    :root {
+        --header-height: 78px;
+    }
+
+    .luxoria-header {
+        padding: 9px 12px;
+    }
+
+    .home-button {
+        min-height: 40px;
+        margin-left: 2px;
+        padding: 0 15px;
+
+        font-size: 13px;
+        gap: 8px;
+    }
+
+    .home-button i {
+        font-size: 19px;
+    }
+
+    .vendegnaptar-oldal {
+        width: calc(100% - 52px);
+        margin: 52px auto 30px;
+    }
+
+    .vendegnaptar-oldal h1 {
+        font-size: 28px;
+        line-height: 1.08;
+    }
+
+    .arany-vonal {
+        width: 42px;
+        margin: 20px auto 24px;
+    }
+
+    .alcim {
+        margin-bottom: 30px;
+        font-size: 12px;
+        letter-spacing: .16em;
+    }
+
+    .vendeg-idopont-sor {
+        width: 100%;
+        margin: 0 auto 14px;
+        padding: 17px 18px;
+
+        gap: 8px;
+        border-radius: 10px;
+    }
+
+    .ora-ikon {
+        font-size: 19px;
+    }
+
+    .idopont-ora {
+        font-size: 16px;
+    }
+
+    .vendeg-nev {
+        font-size: 13px;
+    }
+
+    .idopont-elvalaszto {
+        height: 26px;
+        margin: 0 2px;
+    }
+
+    .status-ikon {
+        flex-basis: 22px;
+        font-size: 19px;
+    }
+
+    .ures-allapot {
+        padding: 8px 10px 0;
+    }
+
+    .ures-allapot > i {
+        margin-bottom: 22px;
+        font-size: 62px;
+    }
+
+    .ures-allapot h2 {
+        font-size: 22px;
+    }
+
+    .ures-allapot p {
+        margin-top: 16px;
+        font-size: 11px;
+        letter-spacing: .12em;
+    }
+
+    .jelmagyarazat {
+        margin-top: 32px;
+        gap: 7px;
+        font-size: 10px;
+    }
+
+    .jelmagyarazat-elem i {
+        font-size: 13px;
+    }
+}
+
+/* =========================
+   KICSI TELEFON
+========================= */
+
+@media (max-width: 350px) {
+
+    :root {
+        --header-height: 72px;
+    }
+
+    .luxoria-header {
+        padding: 8px 9px;
+    }
+
+    .home-button {
+        min-height: 36px;
+        padding: 0 12px;
+
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .home-button i {
+        font-size: 18px;
+    }
+
+    .vendegnaptar-oldal {
+        width: calc(100% - 30px);
+        margin: 45px auto 25px;
+    }
+
+    .vendegnaptar-oldal h1 {
+        font-size: 24px;
+    }
+
+    .arany-vonal {
+        width: 36px;
+        margin: 17px auto 20px;
+    }
+
+    .alcim {
+        margin-bottom: 25px;
+        font-size: 10px;
+        letter-spacing: .13em;
+    }
+
+    .vendeg-idopont-sor {
+        margin: 0 auto 12px;
+        padding: 14px 12px;
+        gap: 6px;
+    }
+
+    .ora-ikon {
+        font-size: 17px;
+    }
+
+    .idopont-ora {
+        font-size: 14px;
+    }
+
+    .vendeg-nev {
+        font-size: 12px;
+    }
+
+    .idopont-elvalaszto {
+        height: 22px;
+        margin: 0 1px;
+    }
+
+    .status-ikon {
+        flex-basis: 20px;
+        font-size: 17px;
+    }
+
+    .ures-allapot > i {
+        font-size: 56px;
+    }
+
+    .ures-allapot h2 {
+        font-size: 20px;
+    }
+
+    .ures-allapot p {
+        font-size: 10px;
+        letter-spacing: .10em;
+    }
+
+    .jelmagyarazat {
+        gap: 5px;
+        font-size: 9px;
+    }
+}

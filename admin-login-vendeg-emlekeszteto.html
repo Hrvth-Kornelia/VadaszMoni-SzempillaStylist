@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vendég-emlékeztető | Admin belépés</title>
+<link rel="manifest" href="manifest.json">
+<!-- App színek -->
+<meta name="theme-color" content="#ffffff">
+<meta name="background-color" content="#ffffff">
+<!-- iOS támogatás -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Luxória">
+<link rel="apple-touch-icon" href="icon.192.jfif">
+<!-- Android ikonok -->
+<link rel="icon" type="image/jpeg" sizes="192x192" href="192favicon.jfif">
+<link rel="icon" type="image/jpeg" sizes="512x512" href="icon.512.jfif">
+
+<!-- Bootstrap -->
+<link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
+  rel="stylesheet">
+<link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.12.1/font/bootstrap-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+  href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&display=swap"
+  rel="stylesheet">
+<link rel="stylesheet" href="admin-login.css">
+
+</head>
+
+<body>
+
+<div class="login-oldal">
+
+  <div class="login-kartya">
+
+    <p class="marka">Vadász Mónika</p>
+
+    <h1>Admin belépés</h1>
+
+    <div class="vonal"></div>
+
+    <p class="alcim">
+      Jelentkezz be az admin felülethez.
+    </p>
+
+    <form id="loginForm">
+
+      <label for="email">E-MAIL</label>
+
+      <input
+        type="email"
+        id="email"
+        autocomplete="email"
+        required
+      >
+
+      <label for="password">JELSZÓ</label>
+
+      <div class="jelszo-mezo">
+
+        <input
+          type="password"
+          id="password"
+          autocomplete="current-password"
+          required
+        >
+
+        <button
+          type="button"
+          id="jelszoMutat"
+          aria-label="Jelszó megjelenítése"
+        >◉</button>
+
+      </div>
+
+      <p id="hiba"></p>
+
+      <button
+        type="submit"
+        id="belepes"
+      >
+        BELÉPÉS
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+
+<!-- Külön vendég-emlékeztető admin belépési JavaScript -->
+<script type="module" src="admin-login-vendeg-emlekeszteto.js"></script>
+
+
+
+</body>
+</html>
+
